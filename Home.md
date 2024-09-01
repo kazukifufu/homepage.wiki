@@ -1,6 +1,12 @@
+参照したサイト
+
+- [自分で作ったWebページをインターネット上に公開しよう！](https://prog-8.com/docs/github-pages)
+- [クロノドライブのHTML辞典](https://html-coding.co.jp/annex/dictionary/html/img/)
+
+<br>
 公開ベージのURL: https://kazukifufu.github.io/homepage/
 
-以下の条件に合うイラストを描いてください
+以下の条件に合うイラストを描いてください Powered by DALL E3
 - 木目調の机の上に、ペンとノートとノートパソコンがある
 - 机の脇に本棚がある
 - 机の正面には壁があり、壁には"道具としてのIT"という文字が書かれている
