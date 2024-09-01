@@ -12,3 +12,10 @@
 - 机の脇に本棚がある
 - 机の正面には壁があり、壁には"道具としてのIT"という文字が書かれている
 - 部屋の窓からは青い空と海が見える
+
+上記で作成したイラストにサイトのタイトルをGoogleのスライドで作成
+https://docs.google.com/presentation/d/1zh2OB5jRv5kSkjzOFaGSpQdGPtDw29dR6vwjrvNZg8I/edit?usp=drive_link
+
+Ubuntuのスクリーンショットアプリで該当部分を切り抜き pngファイルとして保存
+
+
