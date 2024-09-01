@@ -3,6 +3,8 @@
 
 - [自分で作ったWebページをインターネット上に公開しよう！](https://prog-8.com/docs/github-pages)
 - [クロノドライブのHTML辞典](https://html-coding.co.jp/annex/dictionary/html/img/)
+- [【初心者向け】Jekyllで始める静的サイトの生成方法や使い方をわかりやすく解説](https://jitera.com/ja/insights/33597)<br>
+     Jekyll（ジキル）は、静的サイトジェネレータの一種で、Rubyで開発されています
 
 <br>
 公開ベージのURL: https://kazukifufu.github.io/homepage/
