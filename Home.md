@@ -27,4 +27,4 @@ Ubuntuのスクリーンショットアプリで該当部分を切り抜き png�
   - 外付けディスクのマウント先の確認 (mountコマンド)
     - 例 /dev/disk5s1 on /Volumes/EXT-500GB (apfs, local, nodev, nosuid, journaled, noowners)
   - 保存先ディレクトリと外付けディスクのディレクト間にソフトシンボリックリンクを作成する
-    - 例 sudo ln -s /Volumes/EXT-500GB/MobileSync_Backup /Users/kazukif/Library/Application\ Support/MobileSync/Backup
+    - 例 sudo ln -s /Volumes/EXT-500GB/Backup /Users/kazukif/Library/Application\ Support/MobileSync/Backup
