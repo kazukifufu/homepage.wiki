@@ -19,6 +19,11 @@
 
 - 子どものためのプログラミング道場 (CoderDojo Japan)
   - https://coderdojo.jp
+- ｢紙とデジタル｣学びの違いは､経験の差の可能性 SNSのやりすぎは､学びにどんな影響があるか
+  - https://toyokeizai.net/articles/-/441883?utm_campaign=ADict-edu&utm_source=adTKmail&utm_medium=email&utm_content=20211010&mkt_tok=OTA3LUpLVC0yNTEAAAGACAQXFZBfrUzmJQ4COQA5YXqhhcj6GRURucL2oWVtMJMBC82jp2pqV4khVSCYrXoet1SmCSUCqX_MfrX4csoTyrm37HGzPjkwodecjFS5SUzGUA
+- 東京港区｢デジタル教科書｣クラウド利用の実際 紙かデジタルか､二者択一にならない深いワケ
+  - https://toyokeizai.net/articles/-/422750?utm_campaign=ADict-edu&utm_source=adTKmail&utm_medium=email&utm_content=20211010&mkt_tok=OTA3LUpLVC0yNTEAAAGACAQXFYUUwagbkNkl8yeGv1YrFkocYr9OPvAk5PpfrYuJuX8mosKWhR_b-4oTKHimZStLgK8uevKVgYOQ2Q432K8vWl6Ko7lbyWQQ7vQrSpDpaQ
+
 
 - 総務省 情報通信関連：情報通信白書
   - https://www.soumu.go.jp/johotsusintokei/whitepaper/index.html
