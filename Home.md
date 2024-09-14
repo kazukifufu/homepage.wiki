@@ -32,5 +32,9 @@ Ubuntuのスクリーンショットアプリで該当部分を切り抜き png�
 - Ubuntu 24.04.1導入の準備
 
 https://ubuntu.com/download/desktop
+ubuntu-24.04.1-desktop-amd64.iso
 
-https://etcher.balena.io/#download-etcher
+  - balenaEtcherのDownloadとInstall
+    https://etcher.balena.io/#download-etcher
+
+32GBのUSBを使用
