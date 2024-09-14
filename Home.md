@@ -29,4 +29,8 @@ Ubuntuのスクリーンショットアプリで該当部分を切り抜き png�
   - 保存先ディレクトリと外付けディスクのディレクト間にソフトシンボリックリンクを作成する
     - 例 sudo ln -s /Volumes/EXT-500GB/Backup /Users/kazukif/Library/Application\ Support/MobileSync/Backup
 
+- Ubuntu 24.04.1導入の準備
 
+https://ubuntu.com/download/desktop
+
+https://etcher.balena.io/#download-etcher
