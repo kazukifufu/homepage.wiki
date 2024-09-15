@@ -69,5 +69,20 @@
     sudo shutdown -r now
     ```
   <br>
-  - 残課題
-    - 使用するキーボードとキーマッピング問題
+    - 残課題
+      - 使用するキーボードとキーマッピング問題
+
+  - Docker Engineの導入
+    - Reference: [Install Docker Engine on Ubuntu](https://docs.docker.com/engine/install/ubuntu/)
+    ```
+    for pkg in docker.io docker-doc docker-compose docker-compose-v2 podman-docker containerd runc; do sudo apt-get remove $pkg; done
+    ```
+    - "Docker Engine comes bundled with [Docker Desktop for Linux](https://docs.docker.com/desktop/install/linux/). This is the easiest and quickest way to get started."という記載があったため、Docker Desktop for Linuxを導入することを決定
+    - Validate KVM environment
+    ```
+    modprobe kvm
+    modprobe kvm_intel
+    lsmod | grep kvm
+    ls -al /dev/kvm
+    sudo usermod -aG kvm $USER
+    ````
