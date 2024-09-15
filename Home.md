@@ -30,18 +30,17 @@ Ubuntuのスクリーンショットアプリで該当部分を切り抜き png�
     - 例 sudo ln -s /Volumes/EXT-500GB/Backup /Users/kazukif/Library/Application\ Support/MobileSync/Backup
 
 - Ubuntu 24.04.1導入の準備
-
-https://ubuntu.com/download/desktop
-ubuntu-24.04.1-desktop-amd64.iso
-
-  - balenaEtcherのDownloadとInstall
-    https://etcher.balena.io/#download-etcher
-
-32GBのUSBを使用
-
+  - 下記のサイトからisoイメージをダウンロード
+    - https://ubuntu.com/download/desktop
+      - ubuntu-24.04.1-desktop-amd64.iso
+  - ダウンロードしたisoをUSBメモリ(今回は、32GBのものを使用)に書き込む
+    - balenaEtcherをhttps://etcher.balena.io/#download-etcherからDownloadし、MacにInstall
+    - Etcherを起動し、画面に従いisoをUSBメモリへ書き込み
+  - PCのUSB3対応ポートにUSBメモリを挿入し、USBメモリから起動
+    - これまでUbuntu22.04.4が導入されていたSSDをFormatして導入する方針として
 
 ### 2024/9/15
-- Ubuntu 24.04.1導入後の課題
+- Ubuntu 24.04.1導入後の課題(Grubブートローダーに登録されているUbuntu22.04.4のエントリーを事前に削除しなかったため課題発生と認識)
   - Ubuntu 24.04.1導入後、起動時にGrubブートローダのプロンプトが表示され、exitで抜けない限り次に進めない状況が発生
   - Ubuntu 24.04.1のbootパーティションを削除後も状況が同じである
   - 仮説: Ubuntu 22.04時のGrubブートローダが残り悪さをしている
@@ -53,3 +52,8 @@ ubuntu-24.04.1-desktop-amd64.iso
         - 記載のステップ実行後、再起動するとGrubブートローダのプロンプトは表示されることなくWindows11の起動が開始された
     - 仮説に基づく対応で解決
 - Ubuntu 24.04.1導入のやり直し
+  - PC起動時に起動メニューが表示されるまで、キーボードのPF7を連続して押す
+  - 起動メニューの中からUSBメモリーを選択するとUbuntuが起動してくる
+  - Install Ubuntuを選択し導入を進める
+    - 導入時のそれぞれのパネルでの選択の状況はリンク先に記載
+  - 無事にGrubブートローダーの設定も含め、想定していた形(Grubブートローダーを最初に起動し、この画面からUbuntuの起動/Windows Boot Managerの選択を行う)となった
