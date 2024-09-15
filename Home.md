@@ -65,6 +65,7 @@ Ubuntuのスクリーンショットアプリで該当部分を切り抜き png�
   - コンソールログインの場合は、日本語キーボード配列が認識されている
   - sshリモートログインの場合は、日本語キーボード配列が認識されている
   - xrdpリモートログインの場合は、英語キーボード配列になっている?
+- xrdpでクライアントのキーボード種別を認識させる方法 (https://tamapoco.com/archives/6260)
 - /var/log/xrdp.log
 [20240915-15:31:01] [INFO ] Socket 12: AF_INET6 connection received from ::ffff:10.0.3.1 port 61014
 [20240915-15:31:01] [INFO ] Using default X.509 certificate: /etc/xrdp/cert.pem
