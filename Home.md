@@ -60,38 +60,41 @@ Ubuntuのスクリーンショットアプリで該当部分を切り抜き png�
 
 - はてなブログ(https://hatena.blog)の位置付けをどうするか
   - kazukifuの日記(https://kazukifu.hatenablog.com/)としてのコンテンツが残っている
+  - 下書きや個人的なメモはGithub Wikiで管理、公開するものははてなブログで管理
 
 - Ubuntu 24.04.1のキーボード配列を日本語にしているが
   - コンソールログインの場合は、日本語キーボード配列が認識されている
   - sshリモートログインの場合は、日本語キーボード配列が認識されている
   - xrdpリモートログインの場合は、英語キーボード配列になっている?
-- xrdpでクライアントのキーボード種別を認識させる方法 (https://tamapoco.com/archives/6260)
-- /var/log/xrdp.log
-[20240915-15:31:01] [INFO ] Socket 12: AF_INET6 connection received from ::ffff:10.0.3.1 port 61014
-[20240915-15:31:01] [INFO ] Using default X.509 certificate: /etc/xrdp/cert.pem
-[20240915-15:31:01] [INFO ] Using default X.509 key file: /etc/xrdp/key.pem
-[20240915-15:31:01] [INFO ] Security protocol: configured [SSL|RDP], requested [SSL|HYBRID|HYBRID_EX|RDP], selected [SSL]
-[20240915-15:31:22] [INFO ] Connected client computer name: KazukinoMacBook
-[20240915-15:31:22] [WARN ] Received [MS-RDPBCGR] TS_UD_HEADER type 0xc006 is unknown (ignored)
-[20240915-15:31:22] [WARN ] Received [MS-RDPBCGR] TS_UD_HEADER type 0xc00a is unknown (ignored)
-[20240915-15:31:22] [INFO ] xrdp_load_keyboard_layout: Keyboard information sent by the RDP client, keyboard_type:[0x04], keyboard_subtype:[0x00], keylayout:[0x00000000]
-[20240915-15:31:22] [INFO ] xrdp_load_keyboard_layout: model [] variant [] layout [us] options []
-[20240915-15:31:22] [INFO ] TLS connection established from ::ffff:10.0.3.1 port 61014: TLSv1.3 with cipher TLS_AES_256_GCM_SHA384
-[20240915-15:31:22] [INFO ] xrdp_caps_process_pointer: client supports new(color) cursor
-[20240915-15:31:22] [INFO ] xrdp_process_offscreen_bmpcache: support level 0 cache size 0 MB cache entries 0
-[20240915-15:31:22] [INFO ] xrdp_caps_process_codecs: nscodec, codec id 1, properties len 3
-[20240915-15:31:22] [WARN ] Cannot find keymap file /etc/xrdp/km-00000000.ini
-[20240915-15:31:22] [WARN ] Cannot find keymap file /etc/xrdp/km-00000000.ini
-[20240915-15:31:22] [INFO ] Loading keymap file /etc/xrdp/km-00000409.ini
-[20240915-15:31:22] [WARN ] local keymap file for 0x00000000 found and doesn't match built in keymap, using local keymap file
-[20240915-15:31:22] [INFO ] connecting to sesman on 127.0.0.1:3350
-[20240915-15:31:23] [INFO ] xrdp_wm_log_msg: sesman connect ok
-[20240915-15:31:23] [INFO ] sesman connect ok
-[20240915-15:31:23] [INFO ] sending login info to session manager. Please wait...
-[20240915-15:31:23] [INFO ] xrdp_wm_log_msg: login successful for user kazukif on display 10
-[20240915-15:31:23] [INFO ] login successful for user kazukif on display 10
-[20240915-15:31:23] [INFO ] loaded module 'libxup.so' ok, interface size 10296, version 4
-[20240915-15:31:23] [INFO ] started connecting
-[20240915-15:31:23] [INFO ] lib_mod_connect: connecting via UNIX socket
-[20240915-15:31:23] [INFO ] lib_mod_log_peer: xrdp_pid=7838 connected to X11rdp_pid=7843 X11rdp_uid=1000 X11rdp_gid=1000 client_ip=::ffff:10.0.3.1 client_port=61014
-[20240915-15:31:23] [INFO ] connected ok
+  - xrdpでクライアントのキーボード種別を認識させる方法 (https://tamapoco.com/archives/6260)
+  - /var/log/xrdp.logで、Microsoft Remote Desktop(Mac版)からアクセスした時に渡される情報を確認
+    ```
+      [20240915-15:31:01] [INFO ] Socket 12: AF_INET6 connection received from ::ffff:10.0.3.1 port 61014
+      [20240915-15:31:01] [INFO ] Using default X.509 certificate: /etc/xrdp/cert.pem
+      [20240915-15:31:01] [INFO ] Using default X.509 key file: /etc/xrdp/key.pem
+      [20240915-15:31:01] [INFO ] Security protocol: configured [SSL|RDP], requested [SSL|HYBRID|HYBRID_EX|RDP], selected [SSL]
+      [20240915-15:31:22] [INFO ] Connected client computer name: KazukinoMacBook
+      [20240915-15:31:22] [WARN ] Received [MS-RDPBCGR] TS_UD_HEADER type 0xc006 is unknown (ignored)
+      [20240915-15:31:22] [WARN ] Received [MS-RDPBCGR] TS_UD_HEADER type 0xc00a is unknown (ignored)
+      [20240915-15:31:22] [INFO ] xrdp_load_keyboard_layout: Keyboard information sent by the RDP client, keyboard_type:[0x04],       keyboard_subtype:[0x00], keylayout:[0x00000000]
+      [20240915-15:31:22] [INFO ] xrdp_load_keyboard_layout: model [] variant [] layout [us] options []
+      [20240915-15:31:22] [INFO ] TLS connection established from ::ffff:10.0.3.1 port 61014: TLSv1.3 with cipher TLS_AES_256_GCM_SHA384
+      [20240915-15:31:22] [INFO ] xrdp_caps_process_pointer: client supports new(color) cursor
+      [20240915-15:31:22] [INFO ] xrdp_process_offscreen_bmpcache: support level 0 cache size 0 MB cache entries 0
+      [20240915-15:31:22] [INFO ] xrdp_caps_process_codecs: nscodec, codec id 1, properties len 3
+      [20240915-15:31:22] [WARN ] Cannot find keymap file /etc/xrdp/km-00000000.ini
+      [20240915-15:31:22] [WARN ] Cannot find keymap file /etc/xrdp/km-00000000.ini
+      [20240915-15:31:22] [INFO ] Loading keymap file /etc/xrdp/km-00000409.ini
+      [20240915-15:31:22] [WARN ] local keymap file for 0x00000000 found and doesn't match built in keymap, using local keymap file
+      [20240915-15:31:22] [INFO ] connecting to sesman on 127.0.0.1:3350
+      [20240915-15:31:23] [INFO ] xrdp_wm_log_msg: sesman connect ok
+      [20240915-15:31:23] [INFO ] sesman connect ok
+      [20240915-15:31:23] [INFO ] sending login info to session manager. Please wait...
+      [20240915-15:31:23] [INFO ] xrdp_wm_log_msg: login successful for user kazukif on display 10
+      [20240915-15:31:23] [INFO ] login successful for user kazukif on display 10
+      [20240915-15:31:23] [INFO ] loaded module 'libxup.so' ok, interface size 10296, version 4
+      [20240915-15:31:23] [INFO ] started connecting
+      [20240915-15:31:23] [INFO ] lib_mod_connect: connecting via UNIX socket
+      [20240915-15:31:23] [INFO ] lib_mod_log_peer: xrdp_pid=7838 connected to X11rdp_pid=7843 X11rdp_uid=1000 X11rdp_gid=1000 client_ip=::ffff:10.0.3.1 client_port=61014
+      [20240915-15:31:23] [INFO ] connected ok
+    ```
