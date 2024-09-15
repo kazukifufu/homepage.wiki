@@ -38,3 +38,12 @@ ubuntu-24.04.1-desktop-amd64.iso
     https://etcher.balena.io/#download-etcher
 
 32GBのUSBを使用
+
+
+### 2024/9/15
+- Ubuntu 24.04.1導入後の課題
+  - Ubuntu 24.04.1導入後、起動時にgrubのプロンプトが表示され、exitで抜けない限り次に進めない状況が発生
+  - Ubuntu 24.04.1のbootパーティションを削除後も状況が同じである
+  - 仮説: Ubuntu 22.04時のgrubが残り悪さをしている
+    - Ubuntu 22.04時のgrubの削除方法を調査
+    - Ubuntu 22.04時のgrubの削除
