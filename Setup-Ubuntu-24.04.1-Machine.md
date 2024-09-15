@@ -87,3 +87,6 @@
     sudo usermod -aG kvm $USER
     ````
     - [Install Docker Desktop on Ubuntu](https://docs.docker.com/desktop/install/linux/ubuntu/)
+    - kubernetesも導入されることがわかったため、現時点で使う予定のない機能は導入しないことに変更
+    - [Install Docker Engine on Ubuntu](https://docs.docker.com/engine/install/ubuntu/)の手順に従い導入
+
