@@ -57,3 +57,6 @@ Ubuntuのスクリーンショットアプリで該当部分を切り抜き png�
   - Install Ubuntuを選択し導入を進める
     - 導入時のそれぞれのパネルでの選択の状況はリンク先に記載
   - 無事にGrubブートローダーの設定も含め、想定していた形(Grubブートローダーを最初に起動し、この画面からUbuntuの起動/Windows Boot Managerの選択を行う)となった
+
+- はてなブログ(https://hatena.blog)の位置付けをどうするか
+  - kazukifuの日記(https://kazukifu.hatenablog.com/)としてのコンテンツが残っている
