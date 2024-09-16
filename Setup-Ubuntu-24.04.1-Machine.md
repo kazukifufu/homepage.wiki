@@ -179,6 +179,48 @@
       ```
       - 再起動しマウントされていることを確認する
 
+  - NextcloudをDockerで構築(PostgreSQL)
+    - Reference: [NextcloudをDockerで構築(PostgreSQL)](https://qiita.com/sigma7641/items/aeefefba8a14032a0d7b)
+    - 上記サイトに掲載されているdocker-compose.yamlを使う
+    ```
+    version: '2'
+    
+    services:
+    postgres:
+        image: postgres
+        volumes:
+        - ./postgres_data:/var/lib/postgresql/data
+        environment:
+        POSTGRES_DB: nextcloud #postgresqlのdb名
+        POSTGRES_USER: nextcloud #postgresqlのuser名
+        POSTGRES_PASSWORD: P@55w0rd #postgresqlのpassword
+    nextcloud:
+        image: nextcloud
+        environment:
+        - POSTGRES_DB=nextcloud #上で設定したpostgresqlのdb名
+        - POSTGRES_USER=nextcloud　#上で設定したpostgresqlのuser名
+        - POSTGRES_PASSWORD=P@55w0rd #上で設定したpostgresqlのpassword
+        - POSTGRES_HOST=postgres #PosetgreSQLを使う設定を行う
+        - NEXTCLOUD_TRUSTED_DOMAINS=192.168.1.100 #サーバーのドメインを指定する。
+        ports:
+        - 8080:80
+        volumes:
+        - ./nextcloud_data:/var/www/html
+        depends_on:
+        - postgres
+    ```
+    - docker上でNextcloud・postgresqlを起動、停止後のイメージの消去に使用したコマンド
+    ```
+    mkdir {nextcloud_data,postgres_data}
+    docker compose up -d
+    docker compose down
+    docker container ls -a
+    docker images | awk 'NR>1 {print $3}' | xargs docker rmi
+    sudo rm -rf {nextcloud_data,postgres_data}
+    ```
+    - http://localhost:8080 にアクセスし、管理者アカウントを作成する <br>
+      <img width="308" alt="image" src="https://github.com/user-attachments/assets/143d08ce-eaaf-49f3-b653-f5573ae73471">
 
+    - 
 
 
