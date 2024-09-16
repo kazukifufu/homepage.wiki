@@ -162,9 +162,22 @@
     デバイス   開始位置    最後から      セクタ サイズ タイプ
     /dev/sda1      2048 15628052479 15628050432   7.3T Linux ファイルシステム
     ```
+    - /dev/sda1がマウントできることを確認する
     ```
     sudo mount /dev/sda1 /mnt/WD-8TB
     ```
+    - 再起動時にマウントされるように/etc/fstabを編集する
+      - /dev/sda1のUUIDの確認
+      ```
+      sudo blkid /dev/sda1
+      /dev/sda1: LABEL="WD-8TB" UUID="ba0ef62f-2e82-43c2-a1ee-8281606d3f89" BLOCK_SIZE="4096" TYPE="ext4" PARTUUID="d956e2f1-4266-486d-a80b-ca9adc67fb62"
+      ```
+      - /etc/fstabに以下を追加
+      ```
+      UUID=ba0ef62f-2e82-43c2-a1ee-8281606d3f89 /mnt/WD-8TB ext4 defaults 0 0
+      ```
+      - 再起動しマウントされていることを確認する
+
 
 
 
