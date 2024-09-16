@@ -181,6 +181,7 @@
 
   - NextcloudをDockerで構築(PostgreSQL)
     - Reference: [NextcloudをDockerで構築(PostgreSQL)](https://qiita.com/sigma7641/items/aeefefba8a14032a0d7b)
+    - Reference: [Docker Official Image](https://hub.docker.com/_/nextcloud)
     - 上記サイトに掲載されているdocker-compose.yamlを使う
     ```
     version: '2'
