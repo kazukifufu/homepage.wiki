@@ -222,6 +222,8 @@
     - http://localhost:8080 にアクセスし、管理者アカウントを作成する <br>
       <img width="308" alt="image" src="https://github.com/user-attachments/assets/143d08ce-eaaf-49f3-b653-f5573ae73471">
 
-    - 
+  - PhotoPrismをDockerで構築
+    - Reference: [Setup Using Docker Compose](https://docs.photoprism.app/getting-started/docker-compose/)
+    - TBD 
 
 
