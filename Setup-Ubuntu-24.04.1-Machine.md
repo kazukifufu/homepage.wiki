@@ -188,7 +188,7 @@
     
     services:
     postgres:
-        image: postgres
+        image: postgres:16-bookworm
         volumes:
         - ./postgres_data:/var/lib/postgresql/data
         environment:
@@ -196,7 +196,7 @@
         POSTGRES_USER: nextcloud #postgresqlのuser名
         POSTGRES_PASSWORD: P@55w0rd #postgresqlのpassword
     nextcloud:
-        image: nextcloud
+        image: nextcloud:29
         environment:
         - POSTGRES_DB=nextcloud #上で設定したpostgresqlのdb名
         - POSTGRES_USER=nextcloud　#上で設定したpostgresqlのuser名
