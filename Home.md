@@ -98,3 +98,11 @@ Ubuntuのスクリーンショットアプリで該当部分を切り抜き png�
       [20240915-15:31:23] [INFO ] lib_mod_log_peer: xrdp_pid=7838 connected to X11rdp_pid=7843 X11rdp_uid=1000 X11rdp_gid=1000 client_ip=::ffff:10.0.3.1 client_port=61014
       [20240915-15:31:23] [INFO ] connected ok
     ```
+
+### 2024/9/19
+- nextcloudをdockerで稼働できたため、NAS上のファイルの移行を開始した
+  - 移行後のファイルをFessによる検索対象にしたため、以下のコマンドでファイルタイプとサイズの確認を実施
+  ```
+  sudo find "/mnt/WD-8TB/nextcloud/data/admin/files/Documents" -type f ! -name "*.pdf"
+  xxx
+  ```
