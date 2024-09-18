@@ -106,3 +106,4 @@ Ubuntuのスクリーンショットアプリで該当部分を切り抜き png�
   sudo find "/mnt/WD-8TB/nextcloud/data/admin/files/Documents" -type f ! -name "*.pdf"
   sudo find "/mnt/WD-8TB/nextcloud/data/admin/files/Documents" -type f -size +100M
   ```
+  - "Documents/President_MagazineOnline"のディレクトリをコピーするときに、ファイル名が長すぎるというエラーが表示された
