@@ -104,5 +104,5 @@ Ubuntuのスクリーンショットアプリで該当部分を切り抜き png�
   - 移行後のファイルをFessによる検索対象にしたため、以下のコマンドでファイルタイプとサイズの確認を実施
   ```
   sudo find "/mnt/WD-8TB/nextcloud/data/admin/files/Documents" -type f ! -name "*.pdf"
-  xxx
+  sudo find "/mnt/WD-8TB/nextcloud/data/admin/files/Documents" -type f -size +100M
   ```
