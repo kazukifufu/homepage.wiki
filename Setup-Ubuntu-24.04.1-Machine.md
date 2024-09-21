@@ -224,6 +224,13 @@
 
   - PhotoPrismをDockerで構築
     - Reference: [Setup Using Docker Compose](https://docs.photoprism.app/getting-started/docker-compose/)
-    - TBD 
-
+    - 上記サイトの"Step 1: Configure"に従いdocker-compose.yamlをダウンロードし、下記の行を追加する
+    ```
+    "/mnt/WD-8TB/LS-Share/Pictures:/photoprism/originals/LS-Share" # *Additional* media folders can be mounted like this
+    ```
+    - 下記のディレクトリを作成後、起動する
+    ```
+    mkdir {nextcloud_data,postgres_data}
+    docker compose up -d
+    ```
 
