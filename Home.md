@@ -107,3 +107,12 @@ Ubuntuのスクリーンショットアプリで該当部分を切り抜き png�
   sudo find "/mnt/WD-8TB/nextcloud/data/admin/files/Documents" -type f -size +100M
   ```
   - "Documents/President_MagazineOnline"のディレクトリをコピーするときに、ファイル名が長すぎるというエラーが表示された
+
+### 2024/9/21-2024/9/23
+- 上記方針でファイルの移行を開始したが、ファイル名の長さの課題の他にも一部のファイルのコピーでエラーが発生する・エラーの原因がメッセージ等から探れない等々の問題が発生した
+- どのロケーションのデータをマスターにする等の方針を見直すことにした。以下が見直し後の方針である
+  - Fessの全文検索対象　のファイルは、/mnt/WD-8TB/info-shelf/Documents_forFess に配置する
+  - Fessの全文検索対象外のファイルは、/mnt/WD-8TB/info-shelf/Documents_noFess に配置する。今後Fessの全文検索の対象にする場合はファイルを移動させる
+  - /mnt/WD-8TB/info-shelf をDocumentsのマスターとする
+  - /mnt/WD-8TB/nextcloudは、nextcloud上から保存したテンポラリーファイルの置き場とする
+  - Documents以外のファイルのマスターは、/mnt/WD-8TB/LS-Share としる
