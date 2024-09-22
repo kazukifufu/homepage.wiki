@@ -12,3 +12,5 @@
   - [IPv6(MAP-E方式)使用可能ポート確認](https://isecj.jp/tools/portcheck-map-e/)
   - [Cloudflare Tunnel を使って自宅をデータセンターみたいにする](https://zenn.dev/takajun/articles/fbd783e459c722)
 
+- Agile related
+  - [伝統的な品質保証(QA)からアジャイル品質(AQ)へと変わっていこう](https://qiita.com/kenjihiranabe/items/a0795dbdab4c58e746a1)
