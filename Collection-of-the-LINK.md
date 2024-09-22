@@ -19,6 +19,10 @@
 - Agile related
   - [伝統的な品質保証(QA)からアジャイル品質(AQ)へと変わっていこう](https://qiita.com/kenjihiranabe/items/a0795dbdab4c58e746a1)
 
+- Movie related
+  - [Crazy For Friends - Scripts](http://www.livesinabox.com/friends/scripts.shtml)
+
+
 - Gardening related
   - [青シソ 育て方](https://media.oat-agrio.co.jp/howto/vegetable/shiso/)
   - [秋の家庭菜園シーズン到来！9月中旬頃にタネをまき、約１か月で収穫プロが教える“プランター菜園”～初心者にもおすすめ！ラディッシュ・小松菜編～ プランター菜園　４つのポイントと栽培手順を紹介](https://www.takii.co.jp/info/news_210901.html)
