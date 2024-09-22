@@ -23,6 +23,12 @@
   - [Crazy For Friends - Scripts](http://www.livesinabox.com/friends/scripts.shtml)
   - [フレンズ日本語訳付きスクリプト](https://www.thebelltree.com/maim/friends1.html)
 
+- Liberal Arts
+  - [9 Incredible Ways Writing By Hand Benefits Our Bodies And Brains](https://littlethings.com/lifestyle/benefits-of-writing-by-hand)
+
+- Hobby
+  - [Microsoft Ignite Increase power through design](https://learn.microsoft.com/en-us/training/educator-center/instructor-materials/increase-power-through-design)
+
 
 - Gardening related
   - [青シソ 育て方](https://media.oat-agrio.co.jp/howto/vegetable/shiso/)
