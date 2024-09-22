@@ -21,6 +21,7 @@
 
 - Movie related
   - [Crazy For Friends - Scripts](http://www.livesinabox.com/friends/scripts.shtml)
+  - [フレンズ日本語訳付きスクリプト](https://www.thebelltree.com/maim/friends1.html)
 
 
 - Gardening related
