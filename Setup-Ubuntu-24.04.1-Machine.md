@@ -119,6 +119,7 @@
       sudo usermod -aG docker $USER
       ```
   - Ubuntu 24.04に導入したDockerからGPUを使用するための設定
+    - Ref: [Installing the NVIDIA Container Toolkit](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html)
     - Ubuntu 24.04導入時に関連ドライバーの導入するにチェックをつけている
     - NVIDIAのドライバがインストールされていることを確認
     ```
