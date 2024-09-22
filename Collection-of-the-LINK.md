@@ -1,6 +1,9 @@
 - Docker related
   - [【 docker入門 】 docker コンテナ の ネットワーク 概要と設定方法をご紹介](https://hitolog.blog/2022/02/13/docker_tutorial_container_network/)
 
+- Python related
+  - [Generate calendar in Markdown table. Written in Python3](https://github.com/pn11/mdcal)
+
 - Network related
   - [IPv6でサーバーを外部に公開する方法](https://novablog.work/ipv6-server/)
   - [10Gbps IPv6(IPoE)でVPNをWin環境に構築したメモ](https://bibohlog.ltt.jp/setvpn_in_ipv6_network_system_with_wireguard_on_windows_10/)
