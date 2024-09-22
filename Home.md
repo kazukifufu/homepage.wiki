@@ -117,5 +117,12 @@ Ubuntuのスクリーンショットアプリで該当部分を切り抜き png�
   - /mnt/WD-8TB/nextcloudは、nextcloud上から保存したテンポラリーファイルの置き場とする
   - Documents以外のファイルのマスターは、/mnt/WD-8TB/LS-Share とする
   - NAS-LS-6TB(BUFFALO LinkStation LS210D)上のファイルは、バックアップとする
+  - /etc/groupのwww-dataにkazukifを追加し、nextcloudで操作できるように関連ディレクトリの権限を変更
+  ```
+  sudo chown -R www-data:www-data /mnt/WD-8TB/info-shelf
+  sudo chown -R www-data:www-data /mnt/WD-8TB/LS-Share
+  sudo chmod -R g+w /mnt/WD-8TB/info-shelf
+  sudo chmod -R g+w /mnt/WD-8TB/LS-Share
+  ``` 
 - /mnt/WD-8TB/Timemachineと/mnt/WD-8TB/VirtualBoxVMsは移行先を検討中
  
