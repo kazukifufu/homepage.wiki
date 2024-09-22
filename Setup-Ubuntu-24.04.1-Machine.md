@@ -118,6 +118,22 @@
       ```
       sudo usermod -aG docker $USER
       ```
+  - Ubuntu 24.04に導入したDockerからGPUを使用するための設定
+    - Ubuntu 24.04導入時に関連ドライバーの導入するにチェックをつけている
+    - NVIDIAのドライバがインストールされていることを確認
+    ```
+    nvidia-smi
+    ```
+    - NVIDIA Container Toolkitのインストール
+    ```
+    
+    ```
+    - GPUを使用するDockerコンテナを実行
+    ```
+    docker run --gpus all nvidia/cuda:12.3.1-base-ubuntu22.04 nvidia-smi
+    ```
+
+
 
   - 追加ディスクのマウント
     - OSから認識しているデバイスの確認
