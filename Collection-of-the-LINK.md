@@ -6,6 +6,11 @@
 
 - AI related
   - [『人工知能プログラミングのための数学がわかる本』](https://github.com/TeamAidemy/AIMathBook)
+  - [松尾・岩澤研修室 人工知能・深層学習を学ぶためのロードマップ](https://weblab.t.u-tokyo.ac.jp/人工知能・深層学習を学ぶためのロードマップ/)
+  - [東大が無料公開している超良質なPython/Data Science/Cloud教材まとめ (*随時更新)](https://digitaldigital.hatenablog.com/entry/2020/07/21/104040)
+  - [【気温を予測してみよう！】機械学習の第一歩](https://ashikapengin.com/2019/08/14/yosoku-kion/#google_vignette)
+  - [Tensorflow2（Keras）で気温を予測する（第1回）](https://www.arp-corp.co.jp/blog/contents/2022/05/001.html)
+  - [気象庁 過去の気象データ・ダウンロード](https://www.data.jma.go.jp/gmd/risk/obsdl/)
 
 
 - Network related
@@ -25,9 +30,14 @@
 
 - Liberal Arts
   - [9 Incredible Ways Writing By Hand Benefits Our Bodies And Brains](https://littlethings.com/lifestyle/benefits-of-writing-by-hand)
+  - [FranklinCovey Build Your Mission Statement](https://msb.franklincovey.com)
+
 
 - Hobby
   - [Microsoft Ignite Increase power through design](https://learn.microsoft.com/en-us/training/educator-center/instructor-materials/increase-power-through-design)
+  - [旅立ちの日に(ドレミ付き入門)](https://pianojuku-gakuhu.info/forums/topic/1920/)
+  - [さよならマエストロ使用曲主題歌一覧！楽曲音楽動画あり！](https://shirabe-te.com/enter-94/?p=7422/#google_vignette)
+
 
 
 - Gardening related
