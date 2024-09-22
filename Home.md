@@ -115,4 +115,7 @@ Ubuntuのスクリーンショットアプリで該当部分を切り抜き png�
   - Fessの全文検索対象外のファイルは、/mnt/WD-8TB/info-shelf/Documents_noFess に配置する。今後Fessの全文検索の対象にする場合はファイルを移動させる
   - /mnt/WD-8TB/info-shelf をDocumentsのマスターとする
   - /mnt/WD-8TB/nextcloudは、nextcloud上から保存したテンポラリーファイルの置き場とする
-  - Documents以外のファイルのマスターは、/mnt/WD-8TB/LS-Share としる
+  - Documents以外のファイルのマスターは、/mnt/WD-8TB/LS-Share とする
+  - NAS-LS-6TB(BUFFALO LinkStation LS210D)上のファイルは、バックアップとする
+- /mnt/WD-8TB/Timemachineと/mnt/WD-8TB/VirtualBoxVMsは移行先を検討中
+ 
