@@ -4,6 +4,10 @@
 - Python related
   - [Generate calendar in Markdown table. Written in Python3](https://github.com/pn11/mdcal)
 
+- AI related
+  - [『人工知能プログラミングのための数学がわかる本』](https://github.com/TeamAidemy/AIMathBook)
+
+
 - Network related
   - [IPv6でサーバーを外部に公開する方法](https://novablog.work/ipv6-server/)
   - [10Gbps IPv6(IPoE)でVPNをWin環境に構築したメモ](https://bibohlog.ltt.jp/setvpn_in_ipv6_network_system_with_wireguard_on_windows_10/)
@@ -14,3 +18,7 @@
 
 - Agile related
   - [伝統的な品質保証(QA)からアジャイル品質(AQ)へと変わっていこう](https://qiita.com/kenjihiranabe/items/a0795dbdab4c58e746a1)
+
+- Gardening related
+  - [青シソ 育て方](https://media.oat-agrio.co.jp/howto/vegetable/shiso/)
+  - [秋の家庭菜園シーズン到来！9月中旬頃にタネをまき、約１か月で収穫プロが教える“プランター菜園”～初心者にもおすすめ！ラディッシュ・小松菜編～ プランター菜園　４つのポイントと栽培手順を紹介](https://www.takii.co.jp/info/news_210901.html)
