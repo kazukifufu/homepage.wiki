@@ -128,15 +128,27 @@ Ubuntuのスクリーンショットアプリで該当部分を切り抜き png�
 - 開発したプログラム等をGitを使って管理することで端末が変わっても移行等が不要にしたい
   - Gitの初期設定
   ```
-  git config --global user.name kazukifufu
+  git config --global user.name kazukifufu   (globalオプション: ホームディレクトリの.gitconfigに設定が保存される)
   git config --global user.email kazukif@gmail.com
   git config --global init.defaultBranch master   (Git Version2.28以降)
   git config --list
   git config user.name
   git config --global --unset user.name  (user.nameの設定を削除したい場合)
   ```
-    - globalオプション: ホームディレクトリの.gitconfigに設定が保存される
   - Gitローカルリポジトリの作成
+  ```
+  git init
+
+  git add
+  git commit
+  git rm
+
+  git checkout
+  git reset
+
+  git status
+  git diff
+  git log
 
 
   - Gitで管理するディレクトリを、
