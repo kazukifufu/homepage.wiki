@@ -137,7 +137,7 @@ Ubuntuのスクリーンショットアプリで該当部分を切り抜き png�
   ```
   - Gitローカルリポジトリの作成
   ```
-  git init
+  git init   (Git管理の対象外にするファイルがある場合は、.gitignore に指定する)
 
   git add
   git commit
@@ -151,7 +151,7 @@ Ubuntuのスクリーンショットアプリで該当部分を切り抜き png�
   git log
 
 
-  - Gitで管理するディレクトリを、
+  - Gitで管理するディレクトリを、~/Git_
   - Gitディレクトリを、
 
 |
