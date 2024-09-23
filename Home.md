@@ -124,5 +124,23 @@ Ubuntuのスクリーンショットアプリで該当部分を切り抜き png�
   sudo chmod -R g+w /mnt/WD-8TB/info-shelf
   sudo chmod -R g+w /mnt/WD-8TB/LS-Share
   ``` 
-- /mnt/WD-8TB/Timemachineと/mnt/WD-8TB/VirtualBoxVMsは移行先を検討中
+- /mnt/WD-8TB/Timemachineと/mnt/WD-8TB/VirtualBoxVMsは移行先を検討中 <br>
+- 開発したプログラム等をGitを使って管理することで端末が変わっても移行等が不要にしたい
+  - Gitの初期設定
+  ```
+  git config --global user.name kazukifufu
+  git config --global user.email kazukif@gmail.com
+  git config --global init.defaultBranch master   (Git Version2.28以降)
+  git config --list
+  git config user.name
+  git config --global --unset user.name  (user.nameの設定を削除したい場合)
+  ```
+    - globalオプション: ホームディレクトリの.gitconfigに設定が保存される
+  - Gitローカルリポジトリの作成
+
+
+  - Gitで管理するディレクトリを、
+  - Gitディレクトリを、
+
+|
  
