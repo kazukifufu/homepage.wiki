@@ -155,7 +155,9 @@ Ubuntuのスクリーンショットアプリで該当部分を切り抜き png�
 
   - GitHubに公開鍵を設定する
     - SSH Keyの作成
+      - Ref:[気付けばssh-keygen -t の後にrsaでなくed25519と打つことが推奨されていた](https://tech.asahi.co.jp/posts/20231005-bbf6)
+      - Ref:[新しい SSH キーを生成して ssh-agent に追加する](https://docs.github.com/ja/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)
     ```
-    
+    ssh-keygen -t ed25519 -C "your_email@example.com"
     ```
 
