@@ -138,21 +138,24 @@ Ubuntuのスクリーンショットアプリで該当部分を切り抜き png�
   - Gitローカルリポジトリの作成
   ```
   git init   (Git管理の対象外にするファイルがある場合は、.gitignore に指定する)
-
+  ```
+  - その他のコマンド
+  ```
   git add
   git commit
   git rm
-
   git checkout
   git reset
-
   git status
   git diff
   git log
+  ```
+  - Gitで管理するディレクトリを、~/Git_homework とする
+  - GitHub kazukifufu/homework
 
+  - GitHubに公開鍵を設定する
+    - SSH Keyの作成
+    ```
+    
+    ```
 
-  - Gitで管理するディレクトリを、~/Git_homework
-  - Gitディレクトリを、
-
-|
- 
