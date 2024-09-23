@@ -151,7 +151,7 @@ Ubuntuのスクリーンショットアプリで該当部分を切り抜き png�
   git log
 
 
-  - Gitで管理するディレクトリを、~/Git_
+  - Gitで管理するディレクトリを、~/Git_homework
   - Gitディレクトリを、
 
 |
