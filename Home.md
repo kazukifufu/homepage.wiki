@@ -129,7 +129,7 @@ Ubuntuのスクリーンショットアプリで該当部分を切り抜き png�
   - Gitの初期設定
   ```
   git config --global user.name kazukifufu   (globalオプション: ホームディレクトリの.gitconfigに設定が保存される)
-  git config --global user.email kazukif@gmail.com
+  git config --global user.email xxxxx@gmail.com
   git config --global init.defaultBranch master   (Git Version2.28以降)
   git config --list
   git config user.name
