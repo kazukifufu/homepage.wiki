@@ -1,14 +1,25 @@
 ```mermaid
 gantt
-    title Sample of GantChart
+    title ガントチャートのサンプル
     dateFormat  YYYY/MM/DD
-    section task-a
-    task-a-1           :w1-1, 2025/06/25, 3d
-    task-a-2          :w1-2, 2025/07/01, 2d
-    section task-b
-    task-b-1       :b1,after w1-2, 5d
-    task-b-2       :b2, after b1, 2d
-    section task-c
-    task-c-1           :c1, after b1, 5d
-    task-c-2           :c2, after b2, 1d
+    excludes weekends
+    tickInterval 1day
+
+    section タスク①
+     タスクA: done,      wbs11, 2025/06/25, 5d
+     タスクB: active,    wbs12, after wbs11, 2d
+     タスクC: crit,      wbs13, after wbs12, 1d
+     タスクD: milestone, wbs14, after wbs13, 0d
+     タスクE: active,    wbs15, 2025/06/26, until wbs12
+     タスクF: active, 2025/06/29, until wbs13
+     タスクG: vert, 2025/07/01, 0d
+
+    section タスク②
+     タスクA: done,      wbs21, 2025/07/10, 5d
+     タスクB: active,    wbs22, after wbs21, 2d
+     タスクC: crit,      wbs23, after wbs22, 1d
+     タスクD: milestone, wbs24, after wbs23, 0d
+     タスクE: active,    wbs25, 2025/07/16, until wbs22
+     タスクF: active, 2025/07/21, until wbs23
+     タスクG: vert, 2025/07/11, 0d
 ```
