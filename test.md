@@ -23,3 +23,23 @@ gantt
      タスクF: active, 2025/07/21, until wbs23
      タスクG: vert, 2025/07/11, 0d
 ```
+```mermaid
+gitGraph
+   commit id: "Initial commit"
+   commit id: "Main commit 1"
+   commit id: "Main commit 2"
+
+   checkout main
+   branch staging
+   checkout staging
+   commit id: "Staging base commit"
+
+   checkout main
+   branch dev1
+   checkout dev1
+   commit id: "Dev1 commit 1"
+   commit id: "Dev1 commit 2"
+   checkout staging
+   merge dev1
+
+```
