@@ -43,3 +43,13 @@ gitGraph
    merge dev1
 
 ```
+```mermaid
+gitGraph
+   commit id: "Initial"
+   branch develop
+   checkout develop
+   commit id: "dev com 1"
+   commit
+   checkout main
+   merge develop
+```
