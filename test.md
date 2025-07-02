@@ -53,3 +53,17 @@ gitGraph
    checkout main
    merge develop
 ```
+
+```mermaid
+graph TD
+    main["main"]
+    staging["staging"]
+    dev1["Dev1"]
+    dev2["Dev2"]
+    dev3["Dev3"]
+
+    main --- staging
+    staging --- dev1
+    staging --- dev2
+    staging --- dev3
+```
